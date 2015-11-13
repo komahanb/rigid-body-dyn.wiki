@@ -7,6 +7,7 @@ This code is aimed at simulating the kinetics and kinematics of rigid bodies in 
 *Features yet to be implemented:*
 
 1. Implement a iterative solver and preconditioner (using PETSC)
+1. Make the system under study unsteady. 
 2. Implement joint equations
 3. Implement support for multiple-bodies
 4. Handling the amount of data that is printed on to the console and files (e.g. PRINT_LEVEL=LOG,DEBUG,ALL)
@@ -16,3 +17,4 @@ This code is aimed at simulating the kinetics and kinematics of rigid bodies in 
 
 1. Exact Jacobian seems to have issues with rotation and translation matrices (issue opened)
 2. Energy imbalance
+3. Study the study state convergence behavior
