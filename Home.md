@@ -17,4 +17,4 @@ This code is aimed at simulating the kinetics and kinematics of rigid bodies in 
 
 1. Exact Jacobian seems to have issues with rotation and translation matrices (issue opened)
 2. Energy imbalance
-3. Study the study state convergence behavior
+3. Study the steady-state convergence behaviour
