@@ -6,12 +6,13 @@ This code is aimed at simulating the kinetics and kinematics of rigid bodies in 
 
 *Features yet to be implemented:*
 
-- Implement a iterative solver and preconditioner (using PETSC)
-- Implement joint equations
-- Implement support for multiple-bodies
-- Handling the amount of data that is printed on to the console and files (e.g. PRINT_LEVEL=LOG,DEBUG,ALL)
-- Introducing error codes within the program for better exception handling (e.g. ERR = 500,501,502)
+1. Implement a iterative solver and preconditioner (using PETSC)
+2. Implement joint equations
+3. Implement support for multiple-bodies
+4. Handling the amount of data that is printed on to the console and files (e.g. PRINT_LEVEL=LOG,DEBUG,ALL)
+5. Introducing error codes within the program for better exception handling (e.g. ERR = 500,501,502)
 
 *Issues to be resolved:*
 
-> Exact Jacobian seems to have issues with rotation and translation matrices 
+1. Exact Jacobian seems to have issues with rotation and translation matrices (issue opened)
+2. Energy imbalance
